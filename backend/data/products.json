@@ -1,0 +1,8 @@
+[
+  { "id": "p1", "title": "Water Bottle", "price": "12" },
+  { "id": "p2", "title": "Notebook", "price": "5" },
+  { "id": "p3", "title": "Headphones", "price": "29.99" },
+  { "id": "p4", "title": "Pencil", "price": "1.5" },
+  { "id": "p5", "title": "USB Cable", "price": "8.25" },
+  { "id": "p6", "title": "Coffee Mug", "price": "15" }
+] 
